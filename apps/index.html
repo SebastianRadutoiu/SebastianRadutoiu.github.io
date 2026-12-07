@@ -3,156 +3,309 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Apps · XDSS Apps</title>
-<meta name="description" content="Android apps and games by XDSS Apps, with their Google Play pages and privacy policies.">
-<meta name="theme-color" content="#f7f8fa" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0f1114" media="(prefers-color-scheme: dark)">
+<title>Apps | XDSS Apps</title>
+<meta name="description" content="Android apps and games by XDSS Apps: Google Play links, short descriptions and the privacy policy of each app.">
+<link rel="canonical" href="https://www.xdss.net/apps/">
+<meta name="theme-color" content="#f6f8f8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1b26" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="XDSS Apps">
+<meta property="og:title" content="Apps | XDSS Apps">
+<meta property="og:description" content="Android apps and games by XDSS Apps: Google Play links, short descriptions and the privacy policy of each app.">
+<meta property="og:url" content="https://www.xdss.net/apps/">
+<meta property="og:image" content="https://www.xdss.net/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The XDSS Apps logo above a board of our app icons.">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/atkinson-next-400.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="/assets/fonts/enriqueta-600.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="32" height="32">XDSS Apps</a>
+    <a class="brand" href="/"><img src="/assets/logo.svg" alt="" width="36" height="36">XDSS Apps</a>
     <nav class="nav" aria-label="Main">
-      <a href="/">Home</a>
       <a href="/apps/" aria-current="page">Apps</a>
-      <a href="/contact/">Contact</a>
+      <a href="/privacy/">Privacy</a>
       <a href="/company/">Company</a>
+      <a href="/contact/">Contact</a>
     </nav>
   </div>
 </header>
 
-<main>
+<main id="main">
   <div class="wrap">
-    <h1>Our apps</h1>
-    <p class="lead">Our apps are published on Google Play under the XDSS Apps developer account. Each has its own privacy policy, linked below. Google Play links appear here as each app goes live.</p>
-
-    <!--
-      Status per app. When an app goes live in production, replace its
-      <span class="tag">In testing</span> with <span class="tag">On Google Play</span>
-      and uncomment its "Google Play" link.
-    -->
-
-    <h2>Puzzle games</h2>
-    <div class="grid">
-      <article class="card" id="stillgrid">
-        <span class="tag">In testing</span>
-        <h3>Stillgrid: Calm Sudoku</h3>
-        <p>Classic 9x9 Sudoku with a clean board, notes and hints. Offline, no account.</p>
-        <div class="links">
-          <!-- <a href="https://play.google.com/store/apps/details?id=com.xdss.sudoku">Google Play</a> -->
-          <a href="/xdss-privacy/sudoku/">Privacy policy</a>
-          <a href="/xdss-privacy/sudoku/terms/">Terms of service</a>
-        </div>
-      </article>
-
-      <article class="card" id="quadrille">
-        <span class="tag">In testing</span>
-        <h3>Quadrille: Nonogram Puzzles</h3>
-        <p>Picture logic puzzles you solve by reasoning, never by guessing. Daily puzzle.</p>
-        <div class="links">
-          <!-- <a href="https://play.google.com/store/apps/details?id=com.xdss.nonogram">Google Play</a> -->
-          <a href="/xdss-privacy/nonogram/">Privacy policy</a>
-        </div>
-      </article>
-
-      <article class="card" id="clearstone">
-        <span class="tag">In testing</span>
-        <h3>Clearstone: No-Guess Minesweeper</h3>
-        <p>Minesweeper where every board is solvable by logic. No 50/50 guesses, ever.</p>
-        <div class="links">
-          <!-- <a href="https://play.google.com/store/apps/details?id=com.xdss.minesweeper">Google Play</a> -->
-          <a href="/xdss-privacy/minesweeper/">Privacy policy</a>
-        </div>
-      </article>
-
-      <article class="card" id="plumstone">
-        <span class="tag">In testing</span>
-        <h3>Plumstone: Mahjong Solitaire</h3>
-        <p>Calm mahjong solitaire: every deal winnable, big readable tiles, no timer.</p>
-        <div class="links">
-          <!-- <a href="https://play.google.com/store/apps/details?id=com.xdss.mahjong">Google Play</a> -->
-          <a href="/xdss-privacy/mahjong/">Privacy policy</a>
-        </div>
-      </article>
-
-      <article class="card" id="jamaway">
-        <span class="tag">In development</span>
-        <h3>Jamaway: Traffic Escape Puzzle</h3>
-        <p>Tap a car, truck or bus to drive it off the board when its way is clear. Clear the jam. No lives, no timer.</p>
-        <div class="links">
-          <!-- <a href="https://play.google.com/store/apps/details?id=com.xdss.traffic">Google Play</a> -->
-          <!-- <a href="/xdss-privacy/traffic/">Privacy policy</a> -->
-        </div>
-      </article>
+    <div class="page-head">
+      <h1>Apps</h1>
+      <p class="lead">15 apps on Google Play, published by X Dev &amp; Security Solution SRL under the developer name XDSS Apps. Every app is coming to iPhone. Each one has its own privacy policy, linked below.</p>
+      <nav class="cat-nav" aria-label="Categories">
+      <a href="#games">Games</a>
+      <a href="#photo">Photo and drawing</a>
+      <a href="#tools">Everyday tools</a>
+      <a href="#coming">Coming soon</a>
+      </nav>
     </div>
 
-    <h2>Everyday tools</h2>
-    <div class="grid">
-      <article class="card" id="ripe-focus">
-        <span class="tag">In testing</span>
-        <h3>Ripe Focus</h3>
-        <p>A calm Pomodoro focus timer with breaks, reminders and focus statistics.</p>
-        <div class="links">
-          <!-- <a href="https://play.google.com/store/apps/details?id=com.xdss.focustimer">Google Play</a> -->
-          <a href="/xdss-privacy/focustimer/">Privacy policy</a>
+    <section class="category" id="games" aria-labelledby="games-h">
+      <h2 id="games-h">Games</h2>
+      <div class="apps">
+      <article class="app" id="stillgrid">
+        <img class="app-icon" src="/assets/icons/stillgrid-192.webp" width="72" height="72" alt="">
+        <div>
+          <h3>Stillgrid: Calm Sudoku Puzzle</h3>
+          <p>Classic sudoku puzzles on a clean board, easy to expert. Offline, no account.</p>
+          <p class="status">iPhone: coming soon</p>
+          <ul class="app-links">
+            <li><a class="store" href="https://play.google.com/store/apps/details?id=com.xdss.sudoku">Google Play</a></li>
+            <li><a href="/xdss-privacy/sudoku/">Privacy policy</a></li>
+            <li><a href="/xdss-privacy/sudoku/terms/">Terms of service</a></li>
+          </ul>
         </div>
       </article>
-
-      <article class="card" id="pennywren">
-        <span class="tag">In testing</span>
-        <h3>Pennywren</h3>
-        <p>Log spending in seconds and see where your money goes. No account, no bank link.</p>
-        <div class="links">
-          <!-- <a href="https://play.google.com/store/apps/details?id=com.xdss.expenses">Google Play</a> -->
-          <a href="/xdss-privacy/expenses/">Privacy policy</a>
+      <article class="app" id="quadrille">
+        <img class="app-icon" src="/assets/icons/quadrille-192.webp" width="72" height="72" alt="">
+        <div>
+          <h3>Quadrille: Nonogram Puzzles</h3>
+          <p>Nonogram puzzles solved by logic alone, never by guessing, plus a daily grid.</p>
+          <p class="status">iPhone: coming soon</p>
+          <ul class="app-links">
+            <li><a class="store" href="https://play.google.com/store/apps/details?id=com.xdss.nonogram">Google Play</a></li>
+            <li><a href="/xdss-privacy/nonogram/">Privacy policy</a></li>
+          </ul>
         </div>
       </article>
-
-      <article class="card" id="rillo">
-        <span class="tag">In testing</span>
-        <h3>Rillo</h3>
-        <p>Log water in one tap. Gentle reminders only while you're awake, never at night.</p>
-        <div class="links">
-          <!-- <a href="https://play.google.com/store/apps/details?id=com.xdss.hydration">Google Play</a> -->
-          <a href="/xdss-privacy/hydration/">Privacy policy</a>
+      <article class="app" id="clearstone">
+        <img class="app-icon" src="/assets/icons/clearstone-192.webp" width="72" height="72" alt="">
+        <div>
+          <h3>Clearstone: Logic Minesweeper</h3>
+          <p>No-guess minesweeper where every board is solvable by logic. No 50/50 endings.</p>
+          <p class="status">iPhone: coming soon</p>
+          <ul class="app-links">
+            <li><a class="store" href="https://play.google.com/store/apps/details?id=com.xdss.minesweeper">Google Play</a></li>
+            <li><a href="/xdss-privacy/minesweeper/">Privacy policy</a></li>
+          </ul>
         </div>
       </article>
-
-      <article class="card" id="codepeek">
-        <span class="tag">In testing</span>
-        <h3>CodePeek</h3>
-        <p>Scan QR codes and barcodes safely. See where a link goes before you open it.</p>
-        <div class="links">
-          <!-- <a href="https://play.google.com/store/apps/details?id=com.xdss.qrscan">Google Play</a> -->
-          <a href="/xdss-privacy/qrscan/">Privacy policy</a>
+      <article class="app" id="plumstone">
+        <img class="app-icon" src="/assets/icons/plumstone-192.webp" width="72" height="72" alt="">
+        <div>
+          <h3>Plumstone: Mahjong Solitaire</h3>
+          <p>Calm mahjong solitaire with large tiles, winnable deals and a daily challenge.</p>
+          <p class="status">iPhone: coming soon</p>
+          <ul class="app-links">
+            <li><a class="store" href="https://play.google.com/store/apps/details?id=com.xdss.mahjong">Google Play</a></li>
+            <li><a href="/xdss-privacy/mahjong/">Privacy policy</a></li>
+          </ul>
         </div>
       </article>
-
-      <article class="card" id="penleaf">
-        <span class="tag">In testing</span>
-        <h3>Penleaf: Notes &amp; Checklists</h3>
-        <p>Fast, private notes and checklists. No account. Everything saves as you type.</p>
-        <div class="links">
-          <!-- <a href="https://play.google.com/store/apps/details?id=com.xdss.notes">Google Play</a> -->
-          <a href="/xdss-privacy/notes/">Privacy policy</a>
+      <article class="app" id="diadem">
+        <img class="app-icon" src="/assets/icons/diadem-192.webp" width="72" height="72" alt="">
+        <div>
+          <h3>Diadem: Crown Logic Puzzle</h3>
+          <p>A crown logic puzzle: one crown per row, column and region. No guessing needed.</p>
+          <p class="status">iPhone: coming soon</p>
+          <ul class="app-links">
+            <li><a class="store" href="https://play.google.com/store/apps/details?id=com.xdss.crowns">Google Play</a></li>
+            <li><a href="/xdss-privacy/crowns/">Privacy policy</a></li>
+          </ul>
         </div>
       </article>
-    </div>
+      <article class="app" id="jamaway">
+        <img class="app-icon" src="/assets/icons/jamaway-192.webp" width="72" height="72" alt="">
+        <div>
+          <h3>Jamaway: Traffic Jam Puzzle</h3>
+          <p>Traffic jam puzzle: tap cars and buses out of a packed parking lot. No timer.</p>
+          <p class="status">iPhone: coming soon</p>
+          <ul class="app-links">
+            <li><a class="store" href="https://play.google.com/store/apps/details?id=com.xdss.traffic">Google Play</a></li>
+            <li><a href="/xdss-privacy/traffic/">Privacy policy</a></li>
+          </ul>
+        </div>
+      </article>
+      <article class="app" id="sandtide">
+        <img class="app-icon" src="/assets/icons/sandtide-192.webp" width="72" height="72" alt="">
+        <div>
+          <h3>SandTide: Calm Beach Sandbox</h3>
+          <p>Shape damp sand into castles on a calm beach, then watch the tide roll in.</p>
+          <p class="status">iPhone: coming soon</p>
+          <ul class="app-links">
+            <li><a class="store" href="https://play.google.com/store/apps/details?id=com.xdss.sandtide">Google Play</a></li>
+            <li><a href="/xdss-privacy/sandtide/">Privacy policy</a></li>
+          </ul>
+        </div>
+      </article>
+      </div>
+    </section>
+    <section class="category" id="photo" aria-labelledby="photo-h">
+      <h2 id="photo-h">Photo and drawing</h2>
+      <div class="apps">
+      <article class="app" id="cutlight">
+        <img class="app-icon" src="/assets/icons/cutlight-192.webp" width="72" height="72" alt="">
+        <div>
+          <h3>Cutlight: Background Remover</h3>
+          <p>Background remover, portrait blur and photo editor. Photos stay on your phone.</p>
+          <p class="status">iPhone: coming soon</p>
+          <ul class="app-links">
+            <li><a class="store" href="https://play.google.com/store/apps/details?id=com.xdss.cutout">Google Play</a></li>
+            <li><a href="/xdss-privacy/cutout/">Privacy policy</a></li>
+          </ul>
+        </div>
+      </article>
+      <article class="app" id="photorestore">
+        <img class="app-icon" src="/assets/icons/photorestore-192.webp" width="72" height="72" alt="">
+        <div>
+          <h3>PhotoRestore: Fix Old Photos</h3>
+          <p>Scan old prints, fix fading, dust and scratches, add colour. All on your phone.</p>
+          <p class="status">iPhone: coming soon</p>
+          <ul class="app-links">
+            <li><a class="store" href="https://play.google.com/store/apps/details?id=com.xdss.photorestore">Google Play</a></li>
+            <li><a href="/xdss-privacy/photorestore/">Privacy policy</a></li>
+          </ul>
+        </div>
+      </article>
+      <article class="app" id="lineola">
+        <img class="app-icon" src="/assets/icons/lineola-192.webp" width="72" height="72" alt="">
+        <div>
+          <h3>Lineola: Trace &amp; Sketch</h3>
+          <p>Trace any photo onto paper with clean line art, a paper lock and time-lapses.</p>
+          <p class="status">iPhone: coming soon</p>
+          <ul class="app-links">
+            <li><a class="store" href="https://play.google.com/store/apps/details?id=com.xdss.lineola">Google Play</a></li>
+            <li><a href="/xdss-privacy/lineola/">Privacy policy</a></li>
+          </ul>
+        </div>
+      </article>
+      </div>
+    </section>
+    <section class="category" id="tools" aria-labelledby="tools-h">
+      <h2 id="tools-h">Everyday tools</h2>
+      <div class="apps">
+      <article class="app" id="ripe-focus">
+        <img class="app-icon" src="/assets/icons/ripe-focus-192.webp" width="72" height="72" alt="">
+        <div>
+          <h3>Ripe Focus: Study Focus Timer</h3>
+          <p>Focus timer for study and work: timed focus blocks, breaks and focus stats.</p>
+          <p class="status">iPhone: coming soon</p>
+          <ul class="app-links">
+            <li><a class="store" href="https://play.google.com/store/apps/details?id=com.xdss.focustimer">Google Play</a></li>
+            <li><a href="/xdss-privacy/focustimer/">Privacy policy</a></li>
+          </ul>
+        </div>
+      </article>
+      <article class="app" id="pennywren">
+        <img class="app-icon" src="/assets/icons/pennywren-192.webp" width="72" height="72" alt="">
+        <div>
+          <h3>Pennywren: Expense Tracker</h3>
+          <p>Expense tracker: log spending in seconds and set a monthly budget. No bank link.</p>
+          <p class="status">iPhone: coming soon</p>
+          <ul class="app-links">
+            <li><a class="store" href="https://play.google.com/store/apps/details?id=com.xdss.expenses">Google Play</a></li>
+            <li><a href="/xdss-privacy/expenses/">Privacy policy</a></li>
+          </ul>
+        </div>
+      </article>
+      <article class="app" id="rillo">
+        <img class="app-icon" src="/assets/icons/rillo-192.webp" width="72" height="72" alt="">
+        <div>
+          <h3>Rillo: Drink Water Tracker</h3>
+          <p>Water tracker with one-tap logging and drink reminders that stay quiet at night.</p>
+          <p class="status">iPhone: coming soon</p>
+          <ul class="app-links">
+            <li><a class="store" href="https://play.google.com/store/apps/details?id=com.xdss.hydration">Google Play</a></li>
+            <li><a href="/xdss-privacy/hydration/">Privacy policy</a></li>
+          </ul>
+        </div>
+      </article>
+      <article class="app" id="codepeek">
+        <img class="app-icon" src="/assets/icons/codepeek-192.webp" width="72" height="72" alt="">
+        <div>
+          <h3>CodePeek: QR &amp; Barcode Scanner</h3>
+          <p>Safe QR code scanner and barcode reader. See every link before it opens.</p>
+          <p class="status">iPhone: coming soon</p>
+          <ul class="app-links">
+            <li><a class="store" href="https://play.google.com/store/apps/details?id=com.xdss.qrscan">Google Play</a></li>
+            <li><a href="/xdss-privacy/qrscan/">Privacy policy</a></li>
+          </ul>
+        </div>
+      </article>
+      <article class="app" id="penleaf">
+        <img class="app-icon" src="/assets/icons/penleaf-192.webp" width="72" height="72" alt="">
+        <div>
+          <h3>Penleaf: Notes &amp; Checklists</h3>
+          <p>Private notepad for notes, checklists and reminders. Works offline, no account.</p>
+          <p class="status">iPhone: coming soon</p>
+          <ul class="app-links">
+            <li><a class="store" href="https://play.google.com/store/apps/details?id=com.xdss.notes">Google Play</a></li>
+            <li><a href="/xdss-privacy/notes/">Privacy policy</a></li>
+          </ul>
+        </div>
+      </article>
+      </div>
+    </section>
 
-    <p class="muted" style="margin-top:32px">Questions about an app or its privacy policy? <a href="/contact/">Contact us</a>.</p>
+    <section class="category" id="coming" aria-labelledby="coming-h">
+      <h2 id="coming-h">Coming soon</h2>
+      <p>These are not on Google Play yet. Their privacy policies are ready.</p>
+      <div class="apps">
+      <article class="app is-soon" id="restoration">
+        <img class="app-icon" src="/assets/icons/restoration-192.webp" width="72" height="72" alt="">
+        <div>
+          <h3>Restoration: Antique Workshop</h3>
+          <p>Clean, strip, oil and paint 21 old objects back to life. No ads, no timers.</p>
+          <p class="status"><span class="dot" aria-hidden="true"></span>In review on Google Play</p>
+          <ul class="app-links">
+            <li><a href="/xdss-privacy/restoration/">Privacy policy</a></li>
+          </ul>
+        </div>
+      </article>
+      <article class="app is-soon" id="feltway">
+        <img class="app-icon" src="/assets/icons/feltway.svg" width="72" height="72" alt="">
+        <div>
+          <h3>Feltway: Mini Golf</h3>
+          <p>Top-down mini golf on handmade felt courses, with a daily course and pass-the-phone play for 2 to 4 players.</p>
+          <p class="status"><span class="dot" aria-hidden="true"></span>In development</p>
+          <ul class="app-links">
+            <li><a href="/xdss-privacy/minigolf/">Privacy policy</a></li>
+          </ul>
+        </div>
+      </article>
+      <article class="app is-soon" id="clinkwork">
+        <img class="app-icon" src="/assets/icons/clinkwork.svg" width="72" height="72" alt="">
+        <div>
+          <h3>Clinkwork: Marble Machines</h3>
+          <p>Build a marble machine from ramps, gates and lifts so every marble lands in the jar of its own colour.</p>
+          <p class="status"><span class="dot" aria-hidden="true"></span>In development</p>
+          <ul class="app-links">
+            <li><a href="/xdss-privacy/marblemachine/">Privacy policy</a></li>
+          </ul>
+        </div>
+      </article>
+      </div>
+    </section>
+
+    <p class="muted" style="margin-top:3rem">Questions about an app? Write to <a href="mailto:contact@xdss.net">contact@xdss.net</a>. You can also see all our apps on <a href="https://play.google.com/store/apps/developer?id=XDSS+Apps">our Google Play developer page</a>.</p>
   </div>
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
-    <span>© 2026 X Dev &amp; Security Solution SRL</span>
+    <address>
+      <strong>X Dev &amp; Security Solution SRL</strong><br>
+      Str. Marasesti Nr. 10, Targu Jiu 210134, Romania<br>
+      Fiscal code (CUI) 38765124, trade register no. J18/88/30.01.2018<br>
+      <a href="mailto:contact@xdss.net">contact@xdss.net</a>
+    </address>
     <nav aria-label="Footer">
-      <a href="/apps/">Apps &amp; privacy policies</a>
-      <a href="/contact/">Contact</a>
+      <a href="/apps/">Apps</a>
+      <a href="/privacy/">Privacy policies</a>
       <a href="/company/">Company information</a>
-      <a href="/privacy/">Website privacy</a>
+      <a href="/contact/">Contact</a>
     </nav>
   </div>
 </footer>
