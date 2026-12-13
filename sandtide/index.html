@@ -19,9 +19,9 @@
 <body>
 <main>
 <h1>SandTide privacy policy</h1>
-<p class="muted">Publisher: XDSS · Contact: <a href="mailto:contact@xdss.net">contact@xdss.net</a> · Effective date: 3 December 2026 (version 1.4.1: crash reports)</p>
+<p class="muted">Publisher: XDSS · Contact: <a href="mailto:contact@xdss.net">contact@xdss.net</a> · Effective date: 13 December 2026 (the iPhone version added; Android unchanged since 1.4.1)</p>
 
-<p>SandTide is a sand-building game for Android (package <code>com.xdss.sandtide</code>): dig, pile and shape sand on a beach and watch the tide come in. This page explains what the app stores, what leaves your device and when, and what the Google Play services built into the app do. There are no ads, no account, no sign-in and no server of ours: the game keeps everything on your device. The one thing it sends on its own is a crash report when something goes wrong (Firebase Crashlytics, below).</p>
+<p>SandTide is a sand-building game for Android (package <code>com.xdss.sandtide</code>) and iPhone (bundle ID <code>com.xdss.sandtide</code>): dig, pile and shape sand on a beach and watch the tide come in. This page explains what the app stores, what leaves your device and when, and what the Google Play services built into the Android app do. What is different on iPhone is in the section <a href="#iphone">On iPhone</a>. There are no ads, no account, no sign-in and no server of ours: the game keeps everything on your device. The one thing it sends on its own is a crash report when something goes wrong (Firebase Crashlytics, below).</p>
 
 <h2>What the app stores on your device</h2>
 <ul>
@@ -45,7 +45,19 @@
 <p><strong>Firebase Crashlytics.</strong> From version 1.4.1, when the game crashes or runs into an error, it sends a crash report to Firebase Crashlytics, a Google service, so we can find and fix the problem. A report contains the technical details of the crash (the kind of error and where in the game's code it happened, the game's version, the phone model and Android version, free memory and storage, and whether the game was on screen) and a random Crashlytics installation ID that is used only to count how many installations a crash affects. It never contains your beaches, your photos, anything you type or name, and no name, email address or account; the text of the game's error messages is not sent either. Crash reports are not used for advertising. Crash reporting is part of the game and has no setting to turn it off. Firebase keeps crash reports for 90 days. See <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
 <p>The app has no ads and no analytics, and the game engine's (Unity's) online services are turned off. If you let Android share usage and diagnostics data, Google Play may also show us crash reports for SandTide (the phone model, the Android version and where in the game it failed), without your name or account.</p>
 
-<h2>Permissions</h2>
+<h2 id="iphone">On iPhone</h2>
+<p>The iPhone version is the same game and keeps the same things on your device as listed above, with these differences:</p>
+<ul>
+  <li><strong>Purchases: Apple In-App Purchase.</strong> Premium is a one-time purchase handled entirely by Apple through the App Store. The app only learns whether your Apple Account owns Premium; it never sees your payment details. Apple keeps the record of your purchase. Restore purchases asks the App Store again. See <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</li>
+  <li><strong>Ratings.</strong> After you have played for a while, the app may ask iOS to show its rating card, and Settings &gt; Rate SandTide opens the game's page on the App Store. Ratings and reviews go to Apple; the app does not see them.</li>
+  <li><strong>Crash reports.</strong> Firebase Crashlytics works as described above, with the iPhone model and iOS version instead of the phone model and Android version. Only Crashlytics is used from Firebase: no analytics.</li>
+  <li><strong>Photos.</strong> Photos you take stay in the game's own gallery. Share opens the iPhone's share sheet; if you choose Save Image there, iOS asks once for permission to add photos to your library, and the app can only add photos, not see your library. A photo you share goes only to the app you pick.</li>
+  <li><strong>No tracking.</strong> The app does not track you across other companies' apps or websites, does not use the advertising identifier and never shows Apple's tracking prompt.</li>
+  <li><strong>Backups.</strong> If you use iCloud Backup or a computer backup, it may include the game's beaches, settings and photos, under Apple's terms.</li>
+</ul>
+<p>The app asks for no other permission on iPhone: no location, contacts, camera, microphone or access to your photo library beyond adding the photos you choose.</p>
+
+<h2>Permissions (Android)</h2>
 <ul>
   <li><strong>Internet and network state:</strong> to check your Premium purchase with Google Play, to show Google Play's rating card and to send crash reports. The game itself works offline.</li>
   <li><strong>Google Play billing:</strong> to buy Premium.</li>
