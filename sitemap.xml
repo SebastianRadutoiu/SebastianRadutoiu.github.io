@@ -12,6 +12,8 @@
   <url><loc>https://www.xdss.net/xdss-privacy/crowns/</loc></url>
   <url><loc>https://www.xdss.net/xdss-privacy/traffic/</loc></url>
   <url><loc>https://www.xdss.net/xdss-privacy/sandtide/</loc></url>
+  <url><loc>https://www.xdss.net/xdss-privacy/restoration/</loc></url>
+  <url><loc>https://www.xdss.net/xdss-privacy/marblemachine/</loc></url>
   <url><loc>https://www.xdss.net/xdss-privacy/cutout/</loc></url>
   <url><loc>https://www.xdss.net/xdss-privacy/photorestore/</loc></url>
   <url><loc>https://www.xdss.net/xdss-privacy/lineola/</loc></url>
@@ -20,9 +22,7 @@
   <url><loc>https://www.xdss.net/xdss-privacy/hydration/</loc></url>
   <url><loc>https://www.xdss.net/xdss-privacy/qrscan/</loc></url>
   <url><loc>https://www.xdss.net/xdss-privacy/notes/</loc></url>
-  <url><loc>https://www.xdss.net/xdss-privacy/restoration/</loc></url>
   <url><loc>https://www.xdss.net/xdss-privacy/minigolf/</loc></url>
-  <url><loc>https://www.xdss.net/xdss-privacy/marblemachine/</loc></url>
   <url><loc>https://www.xdss.net/xdss-privacy/sudoku/terms/</loc></url>
   <url><loc>https://www.xdss.net/xdss-privacy/nonogram/terms/</loc></url>
   <url><loc>https://www.xdss.net/xdss-privacy/minesweeper/terms/</loc></url>
@@ -30,6 +30,8 @@
   <url><loc>https://www.xdss.net/xdss-privacy/crowns/terms/</loc></url>
   <url><loc>https://www.xdss.net/xdss-privacy/traffic/terms/</loc></url>
   <url><loc>https://www.xdss.net/xdss-privacy/sandtide/terms/</loc></url>
+  <url><loc>https://www.xdss.net/xdss-privacy/restoration/terms/</loc></url>
+  <url><loc>https://www.xdss.net/xdss-privacy/marblemachine/terms/</loc></url>
   <url><loc>https://www.xdss.net/xdss-privacy/cutout/terms/</loc></url>
   <url><loc>https://www.xdss.net/xdss-privacy/photorestore/terms/</loc></url>
   <url><loc>https://www.xdss.net/xdss-privacy/lineola/terms/</loc></url>
@@ -38,7 +40,5 @@
   <url><loc>https://www.xdss.net/xdss-privacy/hydration/terms/</loc></url>
   <url><loc>https://www.xdss.net/xdss-privacy/qrscan/terms/</loc></url>
   <url><loc>https://www.xdss.net/xdss-privacy/notes/terms/</loc></url>
-  <url><loc>https://www.xdss.net/xdss-privacy/restoration/terms/</loc></url>
   <url><loc>https://www.xdss.net/xdss-privacy/minigolf/terms/</loc></url>
-  <url><loc>https://www.xdss.net/xdss-privacy/marblemachine/terms/</loc></url>
 </urlset>
