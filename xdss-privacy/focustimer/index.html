@@ -28,7 +28,7 @@
 <body>
 <main>
   <h1>Ripe Focus – Privacy Policy</h1>
-  <p class="meta">Publisher: XDSS · App: Ripe Focus for Android and iPhone (Android package and iPhone bundle ID <code>com.xdss.focustimer</code>) · Effective date: 17 December 2026<br>
+  <p class="meta">Publisher: XDSS · App: Ripe Focus for Android and iPhone (Android package and iPhone bundle ID <code>com.xdss.focustimer</code>) · Effective date: 30 December 2026<br>
   This policy covers both versions; where they differ, it says so. See also the <a href="terms/">terms of use</a>.</p>
 
   <p>Ripe Focus is a Pomodoro focus timer. This policy explains what data the app handles, where it goes, and the choices you have. In short: your timer settings and focus history stay on your device. The app has no account and no server of its own. The free version shows ads from Google AdMob, and Google collects some data to show them. With your consent, the app also sends anonymous usage statistics to Google Analytics for Firebase. When the app crashes, it sends a crash report to Firebase Crashlytics (on by default, independent of your ad consent choice). You can turn both off in Settings. Premium (a one-time purchase through Google Play or the App Store) removes all ads. On iPhone, the free version asks once whether it may use your device’s advertising identifier; if you decline, ads are simply not personalised.</p>
@@ -88,6 +88,7 @@
     <tr><td>Notifications (<code>POST_NOTIFICATIONS</code>)</td><td>Show the running timer and tell you when a phase ends. Optional; the timer works without it.</td></tr>
     <tr><td>Foreground service (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_SPECIAL_USE</code>)</td><td>Keep the countdown visible and accurate while a phase is running.</td></tr>
     <tr><td>Alarms (<code>SCHEDULE_EXACT_ALARM</code>)</td><td>End a phase on time when the app is in the background. Optional (“Precise alerts” in Settings).</td></tr>
+    <tr><td>Start after a restart (<code>RECEIVE_BOOT_COMPLETED</code>)</td><td>Bring a running timer back after your phone restarts, so its end is still announced.</td></tr>
     <tr><td>Vibration (<code>VIBRATE</code>)</td><td>Vibrate when a phase ends, if you turn it on.</td></tr>
     <tr><td>Internet, network state (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>)</td><td>Load ads and the consent form, and talk to Google Play Billing. The timer itself needs no network.</td></tr>
     <tr><td>Advertising ID and ad services (<code>AD_ID</code>, <code>ACCESS_ADSERVICES_*</code>), <code>WAKE_LOCK</code></td><td>Added by the Google Mobile Ads SDK to serve and measure ads.</td></tr>
